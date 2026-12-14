@@ -1,0 +1,291 @@
+[
+  {
+    "env": "theorem",
+    "source": "Exact_Selmer_Dimensions_sources/descent.tex",
+    "start": 24,
+    "end": 29,
+    "labels": [
+      "dim",
+      "dimformula"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Exact_Selmer_Dimensions.pdf",
+    "page": 3,
+    "number": "Theorem 2.1",
+    "sha256": "fbd3b281da24dae47eaed9a9d9f18ebdb6506e39eeebce1f61d8e36b71c2b3c6"
+  },
+  {
+    "env": "theorem",
+    "source": "Exact_Selmer_Dimensions_sources/fluctuations.tex",
+    "start": 15,
+    "end": 27,
+    "labels": [
+      "law",
+      "pgf"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Exact_Selmer_Dimensions.pdf",
+    "page": 5,
+    "number": "Theorem 3.1",
+    "sha256": "ff5c1eb47f501b8fde494240649b724698da2bb01bae9f1e326a891ba287ddb2"
+  },
+  {
+    "env": "lemma",
+    "source": "Exact_Selmer_Dimensions_sources/fluctuations.tex",
+    "start": 33,
+    "end": 35,
+    "labels": [
+      "except"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Exact_Selmer_Dimensions.pdf",
+    "page": 5,
+    "number": "Lemma 3.2",
+    "sha256": "d8ce458a21f12316b37907b0310727bd614a83d59bbb1090e5a3a368516796eb"
+  },
+  {
+    "env": "proposition",
+    "source": "Exact_Selmer_Dimensions_sources/linear-law.tex",
+    "start": 6,
+    "end": 19,
+    "labels": [
+      "linear-law"
+    ],
+    "caption": "The integer difference on the full parameter line",
+    "refs": [
+      "law"
+    ],
+    "pdf": "Exact_Selmer_Dimensions.pdf",
+    "page": 7,
+    "number": "Proposition 3.3",
+    "sha256": "76ee4399dbe4c4215aad13768122f7f03397f41995d09f069af02f32323b71c6"
+  },
+  {
+    "env": "proposition",
+    "source": "Exact_Selmer_Dimensions_sources/agreement.tex",
+    "start": 10,
+    "end": 17,
+    "labels": [
+      "agree",
+      "agreeeq"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Exact_Selmer_Dimensions.pdf",
+    "page": 8,
+    "number": "Proposition 4.1",
+    "sha256": "2148174f17db7eaf1e65b36200242cb27827cab20971f71639be866ba9d8c05f"
+  },
+  {
+    "env": "corollary",
+    "source": "Exact_Selmer_Dimensions_sources/agreement.tex",
+    "start": 28,
+    "end": 35,
+    "labels": [
+      "transfer",
+      "transfer1",
+      "transfer2"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Exact_Selmer_Dimensions.pdf",
+    "page": 9,
+    "number": "Corollary 4.2",
+    "sha256": "f1e7cbd79e4e84c264d653597c22e5cfe7a8bc955091de580b64e6e46c32ffac"
+  },
+  {
+    "env": "theorem",
+    "source": "Exact_Selmer_Dimensions_sources/linear-signs.tex",
+    "start": 13,
+    "end": 27,
+    "labels": [
+      "linear-signs"
+    ],
+    "caption": "Logarithmic balance after local corrections",
+    "refs": [],
+    "pdf": "Exact_Selmer_Dimensions.pdf",
+    "page": 10,
+    "number": "Theorem 4.3",
+    "sha256": "481984af0a57583df2163e5e0e0f10e698d951414e912ede829047b6d9f3ad18"
+  },
+  {
+    "env": "lemma",
+    "source": "Exact_Selmer_Dimensions_sources/cubic.tex",
+    "start": 24,
+    "end": 26,
+    "labels": [
+      "marks"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Exact_Selmer_Dimensions.pdf",
+    "page": 11,
+    "number": "Lemma 5.1",
+    "sha256": "b7c11cd96bfc5b4bd763194a580b9bf8c9b74ed6251f6886d396fe7935caf2ed"
+  },
+  {
+    "env": "proposition",
+    "source": "Exact_Selmer_Dimensions_sources/cubic.tex",
+    "start": 34,
+    "end": 36,
+    "labels": [
+      "diag"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Exact_Selmer_Dimensions.pdf",
+    "page": 12,
+    "number": "Proposition 5.2",
+    "sha256": "605c04fee87a809ac97f6bf7a80da1baeba1df03a116de219b948ac7228ad3fe"
+  },
+  {
+    "env": "lemma",
+    "source": "Exact_Selmer_Dimensions_sources/root.tex",
+    "start": 17,
+    "end": 25,
+    "labels": [
+      "rootid",
+      "cw"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Exact_Selmer_Dimensions.pdf",
+    "page": 13,
+    "number": "Lemma 6.1",
+    "sha256": "4d5b0b243079b205dc2f1b5ea18d7de4038834aec1b3ba8d93e57d8928bcaec1"
+  },
+  {
+    "env": "lemma",
+    "source": "Exact_Selmer_Dimensions_sources/root.tex",
+    "start": 37,
+    "end": 46,
+    "labels": [
+      "dyadic"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Exact_Selmer_Dimensions.pdf",
+    "page": 14,
+    "number": "Lemma 6.2",
+    "sha256": "fe392774d3a2b06929da2f3d3c7c241485b3dbbe68514cb41410bbdfd13b5fb4"
+  },
+  {
+    "env": "theorem",
+    "source": "Exact_Selmer_Dimensions_sources/asymptotic.tex",
+    "start": 20,
+    "end": 30,
+    "labels": [
+      "weighted",
+      "weightedmean",
+      "bconstant"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Exact_Selmer_Dimensions.pdf",
+    "page": 15,
+    "number": "Theorem 7.1",
+    "sha256": "0023aca088caa961f1691c59ff74d57606214d8fa54f072d990b1b09437205dd"
+  },
+  {
+    "env": "lemma",
+    "source": "Exact_Selmer_Dimensions_sources/asymptotic.tex",
+    "start": 38,
+    "end": 47,
+    "labels": [
+      "heckesw"
+    ],
+    "caption": "Hecke--Siegel--Walfisz in a fixed field",
+    "refs": [],
+    "pdf": "Exact_Selmer_Dimensions.pdf",
+    "page": 15,
+    "number": "Lemma 7.2",
+    "sha256": "509b910356b5fbd13f8a14b016b40cf9f4a45b87258d3e56e97ebb8918054760"
+  },
+  {
+    "env": "lemma",
+    "source": "Exact_Selmer_Dimensions_sources/asymptotic.tex",
+    "start": 68,
+    "end": 84,
+    "labels": [
+      "progressiontransfer"
+    ],
+    "caption": "Uniform progression expansion",
+    "refs": [],
+    "pdf": "Exact_Selmer_Dimensions.pdf",
+    "page": 16,
+    "number": "Lemma 7.3",
+    "sha256": "2e2b40de225a6c2c02bf3e4edcb49d90541b54bfa9eef91bf4c95df56eeb2c50"
+  },
+  {
+    "env": "lemma",
+    "source": "Exact_Selmer_Dimensions_sources/asymptotic.tex",
+    "start": 121,
+    "end": 129,
+    "labels": [
+      "squaretransfer"
+    ],
+    "caption": "Uniform transfer through the local conditions",
+    "refs": [
+      "sdcoeff"
+    ],
+    "pdf": "Exact_Selmer_Dimensions.pdf",
+    "page": 17,
+    "number": "Lemma 7.4",
+    "sha256": "1d822d0ad786ffe5a902f318ef3e1ae9a043ebe0dde9d96a2105132df38b2149"
+  },
+  {
+    "env": "theorem",
+    "source": "Exact_Selmer_Dimensions_sources/strata.tex",
+    "start": 28,
+    "end": 39,
+    "labels": [
+      "strata",
+      "exactstratum",
+      "bac"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Exact_Selmer_Dimensions.pdf",
+    "page": 19,
+    "number": "Theorem 8.1",
+    "sha256": "92c9d290649d5a12844e1f2e1f8206794f42a102a71bd5d2239646b04344a56d"
+  },
+  {
+    "env": "corollary",
+    "source": "Exact_Selmer_Dimensions_sources/strata.tex",
+    "start": 69,
+    "end": 78,
+    "labels": [
+      "conditional"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Exact_Selmer_Dimensions.pdf",
+    "page": 20,
+    "number": "Corollary 8.2",
+    "sha256": "d5ff76d4958db6439f1f6343827bc202b884e01cd4be3f2d92f173a3222fc910"
+  },
+  {
+    "env": "theorem",
+    "source": "Exact_Selmer_Dimensions_sources/secondterm.tex",
+    "start": 6,
+    "end": 19,
+    "labels": [
+      "second",
+      "twoterms",
+      "secondconst"
+    ],
+    "caption": "",
+    "refs": [
+      "bconstant",
+      "bac"
+    ],
+    "pdf": "Exact_Selmer_Dimensions.pdf",
+    "page": 21,
+    "number": "Theorem 8.3",
+    "sha256": "e0435b3d220b25d2f65c619bb99af0cb08775e9325d33a3046cd6530e124f66c"
+  }
+]

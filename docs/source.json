@@ -1,0 +1,25 @@
+{
+  "id": 24578919,
+  "title": "Exact Selmer dimensions and signed averages in two elliptic families",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.24578919",
+  "conceptdoi": "10.5281/zenodo.24578918",
+  "publication_date": "2026-11-27",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "Exact_Selmer_Dimensions.pdf",
+      "url": "https://zenodo.org/api/records/24578919/files/Exact_Selmer_Dimensions.pdf/content",
+      "size": 672191,
+      "checksum": "md5:935c385e28a17a20045e2e8a92e7476e",
+      "sha256": "790139abb90fda88505eabfd4fc1af393afe888d3d2837638712e23a04a3a74c"
+    },
+    {
+      "filename": "Exact_Selmer_Dimensions_sources.zip",
+      "url": "https://zenodo.org/api/records/24578919/files/Exact_Selmer_Dimensions_sources.zip/content",
+      "size": 76622,
+      "checksum": "md5:35e860402d574c8220f5ad83fa7e8d53",
+      "sha256": "8e2b609be931d520905d544d486706e22067c7a770f5d1a61621ba0750c742fc"
+    }
+  ]
+}
